@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Мини-игры</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+<a href="#clicker">Кликер</a>
+<a href="#adventure">Генератор приключений</a>
+<a href="#guess">Угадай число</a>
+</nav>
+
+<section id="clicker" class="game">
+<h2>Кликер</h2>
+<p>Очки: <span id="score">0</span></p>
+<button id="clickBtn">Клик!</button>
+<button id="resetBtn">Сбросить</button>
+<p>Осталось секунд: <span id="timer">30</span></p>
+</section>
+
+<section id="adventure" class="game">
+<h2>Генератор приключений</h2>
+<p id="story">Нажмите кнопку для генерации приключения</p>
+<button id="genBtn">Сгенерировать</button>
+</section>
+
+<section id="guess" class="game">
+<h2>Угадай число</h2>
+<input id="numInput" type="number" min="1" max="100" placeholder="1-100">
+<button id="guessBtn">Проверить</button>
+<p id="hint"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
